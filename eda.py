@@ -1,20 +1,5 @@
-# ============================================================
-# CodeAlpha Data Analytics Internship
-# Task 2 - Exploratory Data Analysis (EDA)
-# Dataset: books.csv
-# Author: Yuvedha Dhandapani
-# ============================================================
-
-# ==========================
-# IMPORT LIBRARIES
-# ==========================
-
 import pandas as pd
 import matplotlib.pyplot as plt
-
-# ==========================
-# LOAD DATASET
-# ==========================
 
 df = pd.read_csv("books.csv")
 
